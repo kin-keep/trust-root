@@ -39,7 +39,7 @@ Run the full verification suite from the repository root:
 ### 1. HTTPS Byte-for-Byte Parity (`./parity.sh`)
 
 - **Requirements:** `bash`, `curl`, `diff`, `mktemp`, `jq` (zero Node/npm).
-- **What it checks:** Reads `trustBaseUrl` (`https://getkinkeep.app`) from `trust-root.json`, fetches every mirrored apex artifact (`.well-known/did.jsonl`, `.well-known/did-configuration.json`, `.well-known/pgp-key.txt`, `.well-known/security.txt`, `whois.vp`, `status/*`, `signatures/*.asc`) over HTTPS, and verifies byte-for-byte parity against this repository.
+- **What it checks:** Reads `trustBaseUrl` from `trust-root.json`, fetches every mirrored apex artifact (`.well-known/did.jsonl`, `.well-known/did-configuration.json`, `.well-known/pgp-key.txt`, `.well-known/security.txt`, `whois.vp`, `status/*`, `signatures/*.asc`) over HTTPS, and verifies byte-for-byte parity against this repository.
 
 ```bash
 ./parity.sh
