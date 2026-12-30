@@ -1,0 +1,27 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2"
+  ],
+  "id": "https://getkinkeep.app/status/1",
+  "type": [
+    "VerifiableCredential",
+    "BitstringStatusListCredential"
+  ],
+  "issuer": "did:webvh:QmeL8J9aVx5UnAhuA65uGC7VLtqaAPkPwWzPyBArzybNb8:getkinkeep.app",
+  "validFrom": "2026-12-28T12:20:58.878Z",
+  "validUntil": "2027-01-18T12:20:58.878Z",
+  "credentialSubject": {
+    "id": "https://getkinkeep.app/status/1#list",
+    "type": "BitstringStatusList",
+    "statusPurpose": "revocation",
+    "encodedList": "uH4sIAAAAAAAAE-3BMQEAAADCoPVPbQwfoAAAAAAAAAAAAAAAAAAAAIC3AYbSVKsAQAAA"
+  },
+  "proof": {
+    "type": "DataIntegrityProof",
+    "cryptosuite": "eddsa-jcs-2022",
+    "verificationMethod": "did:webvh:QmeL8J9aVx5UnAhuA65uGC7VLtqaAPkPwWzPyBArzybNb8:getkinkeep.app#key-1",
+    "created": "2026-12-28T12:20:58.895Z",
+    "proofPurpose": "assertionMethod",
+    "proofValue": "z4oNgW5bfzpaEExvGXaiuW8nQFBP4dJUZ9ZG1GGTM9pSthUULrdYzBKHsUYyp2wcAmBvhCJAhy95nzQR4H4tw37Do"
+  }
+}

@@ -1,0 +1,16 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Contact: mailto:security@getkinkeep.app
+Expires: 2027-12-01T00:00:00Z
+Encryption: https://getkinkeep.app/.well-known/pgp-key.txt
+Preferred-Languages: en, es
+Canonical: https://getkinkeep.app/.well-known/security.txt
+Policy: https://www.getkinkeep.app/security
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQTjXa+bdUOHzdXCvxL3XMtT+bff6QUCay6EHAAKCRD3XMtT+bff
+6b9vAQCB94+oZZ8ZXH/qOk6Z4mUjmrp+9jFNOWZGkhJh1VCScQD/ZZ++f0Xf4t9H
+5HYr34A5wjPDUQdai9ip3rdqLVqOdAM=
+=dBCj
+-----END PGP SIGNATURE-----

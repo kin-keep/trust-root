@@ -1,0 +1,14 @@
+{
+  "name": "kinkeep-trust-root-verify",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@digitalbazaar/data-integrity": "2.5.0",
+    "@digitalbazaar/eddsa-jcs-2022-cryptosuite": "1.0.0",
+    "@gonz0/did-linkage": "0.1.1",
+    "didwebvh-ts": "3.2.0",
+    "jsonld-signatures": "11.6.0",
+    "openpgp": "6.3.3"
+  }
+}

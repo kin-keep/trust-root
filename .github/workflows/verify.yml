@@ -1,0 +1,90 @@
+name: "Verify Trust Root"
+
+on:
+  push:
+    branches:
+      - main
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    name: "Verify Trust Root Artifacts"
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      verified_at: ${{ steps.run_verify.outputs.verified_at }}
+    steps:
+      - name: Checkout Mirror
+        uses: actions/checkout@v7
+
+      - name: Run Verification Script
+        id: run_verify
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo "verified_at=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_OUTPUT"
+          ./verify.sh 2>&1 | tee verify-output.txt
+
+      - name: Upload Verification Output
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: verify-output
+          path: verify-output.txt
+          retention-days: 1
+          if-no-files-found: error
+
+  publish-report:
+    name: "Publish Verification Report"
+    needs: verify
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout Mirror
+        uses: actions/checkout@v7
+
+      - name: Download Verification Output
+        uses: actions/download-artifact@v8
+        with:
+          name: verify-output
+          path: artifact
+
+      - name: Render Static Report
+        shell: bash
+        env:
+          VERIFY_RESULT: ${{ needs.verify.result }}
+          VERIFIED_AT: ${{ needs.verify.outputs.verified_at }}
+          COMMIT_SHA: ${{ github.sha }}
+          REPOSITORY: ${{ github.repository }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          node .github/scripts/render-report.mjs
+
+      - name: Upload Pages Artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

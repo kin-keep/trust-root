@@ -1,0 +1,144 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2"
+  ],
+  "type": [
+    "VerifiablePresentation"
+  ],
+  "holder": "did:webvh:QmeL8J9aVx5UnAhuA65uGC7VLtqaAPkPwWzPyBArzybNb8:getkinkeep.app",
+  "verifiableCredential": [
+    {
+      "@context": [
+        "https://www.w3.org/ns/credentials/v2",
+        "https://w3id.org/people/gonzalob/social/v1"
+      ],
+      "type": [
+        "VerifiableCredential",
+        "SocialProfileCredential"
+      ],
+      "issuer": "did:webvh:QmeL8J9aVx5UnAhuA65uGC7VLtqaAPkPwWzPyBArzybNb8:getkinkeep.app",
+      "validFrom": "2026-12-07T10:52:12.338Z",
+      "credentialSubject": {
+        "id": "did:webvh:QmeL8J9aVx5UnAhuA65uGC7VLtqaAPkPwWzPyBArzybNb8:getkinkeep.app",
+        "account": {
+          "type": "OnlineAccount",
+          "network": "pgp",
+          "service": "https://keys.openpgp.org",
+          "username": "E35DAF9B754387CDD5C2BF12F75CCB53F9B7DFE9",
+          "url": "https://keys.openpgp.org/vks/v1/by-fingerprint/E35DAF9B754387CDD5C2BF12F75CCB53F9B7DFE9"
+        }
+      },
+      "validUntil": "2081-11-23T10:52:12.338Z",
+      "evidence": [
+        {
+          "id": "https://getkinkeep.app/signatures/did-pgp-evidence-20261207.asc",
+          "type": [
+            "SocialProfileVerification"
+          ]
+        }
+      ],
+      "credentialStatus": {
+        "id": "https://getkinkeep.app/status/1#46683",
+        "type": "BitstringStatusListEntry",
+        "statusPurpose": "revocation",
+        "statusListIndex": "46683",
+        "statusListCredential": "https://getkinkeep.app/status/1"
+      },
+      "proof": {
+        "type": "DataIntegrityProof",
+        "cryptosuite": "eddsa-jcs-2022",
+        "verificationMethod": "did:webvh:QmeL8J9aVx5UnAhuA65uGC7VLtqaAPkPwWzPyBArzybNb8:getkinkeep.app#key-1",
+        "created": "2026-12-07T10:52:12.338Z",
+        "proofPurpose": "assertionMethod",
+        "proofValue": "z2fpXZaMAJEJuKPUPvpc3Hgfi2k75tztXD6PudoBaCitteDJgcnR1r71Yip2SEMaHv7LoEZfZ1w9N4UTZHfyFcWKC"
+      }
+    },
+    {
+      "@context": [
+        "https://www.w3.org/ns/credentials/v2",
+        "https://identity.foundation/.well-known/did-configuration/v1"
+      ],
+      "type": [
+        "VerifiableCredential",
+        "DomainLinkageCredential"
+      ],
+      "issuer": "did:webvh:QmeL8J9aVx5UnAhuA65uGC7VLtqaAPkPwWzPyBArzybNb8:getkinkeep.app",
+      "validFrom": "2026-12-07T07:49:12.910Z",
+      "credentialSubject": {
+        "id": "did:webvh:QmeL8J9aVx5UnAhuA65uGC7VLtqaAPkPwWzPyBArzybNb8:getkinkeep.app",
+        "origin": "https://getkinkeep.app"
+      },
+      "validUntil": "2028-03-01T07:49:12.910Z",
+      "credentialStatus": {
+        "id": "https://getkinkeep.app/status/1#101690",
+        "type": "BitstringStatusListEntry",
+        "statusPurpose": "revocation",
+        "statusListIndex": "101690",
+        "statusListCredential": "https://getkinkeep.app/status/1"
+      },
+      "proof": {
+        "type": "DataIntegrityProof",
+        "cryptosuite": "eddsa-jcs-2022",
+        "verificationMethod": "did:webvh:QmeL8J9aVx5UnAhuA65uGC7VLtqaAPkPwWzPyBArzybNb8:getkinkeep.app#key-1",
+        "created": "2026-12-07T07:49:12.910Z",
+        "proofPurpose": "assertionMethod",
+        "proofValue": "zbKz7ELtZRwhZfPffaQ48E4SqAD9jhAd1SVVm5AEU2zYek3CFxTxpPzBWqCAJF6yvWLhZvk9qJLUTR1Ut2cQAXZL"
+      }
+    },
+    {
+      "@context": [
+        "https://www.w3.org/ns/credentials/v2",
+        "https://w3id.org/people/gonzalob/social/v1"
+      ],
+      "type": [
+        "VerifiableCredential",
+        "SocialProfileCredential"
+      ],
+      "issuer": "did:webvh:QmeL8J9aVx5UnAhuA65uGC7VLtqaAPkPwWzPyBArzybNb8:getkinkeep.app",
+      "validFrom": "2026-12-29T17:57:53.337Z",
+      "credentialSubject": {
+        "id": "did:webvh:QmeL8J9aVx5UnAhuA65uGC7VLtqaAPkPwWzPyBArzybNb8:getkinkeep.app",
+        "account": {
+          "type": "OnlineAccount",
+          "network": "github",
+          "service": "https://github.com",
+          "username": "kin-keep",
+          "url": "https://github.com/kin-keep"
+        }
+      },
+      "validUntil": "2081-12-15T17:57:53.337Z",
+      "evidence": [
+        {
+          "id": "https://github.com/kin-keep/.github/blob/main/did.txt",
+          "type": [
+            "SocialProfileVerification"
+          ]
+        }
+      ],
+      "credentialStatus": {
+        "id": "https://getkinkeep.app/status/1#62309",
+        "type": "BitstringStatusListEntry",
+        "statusPurpose": "revocation",
+        "statusListIndex": "62309",
+        "statusListCredential": "https://getkinkeep.app/status/1"
+      },
+      "proof": {
+        "type": "DataIntegrityProof",
+        "cryptosuite": "eddsa-jcs-2022",
+        "verificationMethod": "did:webvh:QmeL8J9aVx5UnAhuA65uGC7VLtqaAPkPwWzPyBArzybNb8:getkinkeep.app#key-1",
+        "created": "2026-12-29T17:57:53.337Z",
+        "proofPurpose": "assertionMethod",
+        "proofValue": "z3n1D61rvgm9wtNjq47KDn8cx4k9RaWJrznAcxM9sWpRfnQ2hTG6D6e7q5obrDvgJxnd9ja1Sm835Xq6yqmowRxsV"
+      }
+    }
+  ],
+  "proof": {
+    "type": "DataIntegrityProof",
+    "cryptosuite": "eddsa-jcs-2022",
+    "verificationMethod": "did:webvh:QmeL8J9aVx5UnAhuA65uGC7VLtqaAPkPwWzPyBArzybNb8:getkinkeep.app#key-1",
+    "created": "2026-12-29T17:59:10.667Z",
+    "expires": "2027-06-27T17:59:10.667Z",
+    "proofPurpose": "assertionMethod",
+    "proofValue": "zeX387JYLwR1H164mrmtKJjfmToSiaNJh8LNcGkkfeDiuofxnVu1UM9zZfyKA3f8KA7hk6bDqZtbyiW5s6Ck2dux"
+  }
+}
